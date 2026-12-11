@@ -1,0 +1,20 @@
+@import "./color_schemes/dark";
+
+// GTA VI Leonida / Vice City Synthwave Dark Palette Overrides
+$body-background-color: #0d0b1e;
+$sidebar-color: #130f2b;
+$search-background-color: #191438;
+$table-background-color: #15112e;
+$code-background-color: #171233;
+$feedback-color: darken($sidebar-color, 3%);
+
+$body-text-color: #f3effb;
+$body-heading-color: #ffffff;
+$nav-child-link-color: #c9bfe6;
+$search-result-preview-color: #c9bfe6;
+
+$link-color: #00e5ff;
+$btn-primary-color: #ff2d95;
+$base-button-color: #1e1842;
+
+$border-color: #2e2459;

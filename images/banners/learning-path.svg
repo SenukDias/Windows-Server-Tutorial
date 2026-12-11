@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320">
+  <defs>
+    <linearGradient id="lpBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0B1E"/>
+      <stop offset="50%" stop-color="#171136"/>
+      <stop offset="100%" stop-color="#240F46"/>
+    </linearGradient>
+    <linearGradient id="lpBorder" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="50%" stop-color="#FF7A2F"/>
+      <stop offset="100%" stop-color="#FF2D95"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="3" y="3" width="1194" height="314" rx="18" fill="url(#lpBg)" stroke="url(#lpBorder)" stroke-width="3"/>
+
+  <!-- Header Title -->
+  <text x="600" y="42" text-anchor="middle" font-family="Arial Black, Impact, Segoe UI, sans-serif" font-size="20" font-weight="900" fill="#FFFFFF" letter-spacing="2">🌴 THE 16-MISSION LEONIDA SYNDICATE PROGRESSION ROADMAP</text>
+  <text x="600" y="64" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#FFD36E" letter-spacing="1.2">EVERY MODULE INCLUDES DESKTOP GUI • WINDOWS ADMIN CENTER WEB • POWERSHELL CLI • WANTED TROUBLESHOOTING</text>
+
+  <!-- Connecting Neon Highway Line -->
+  <line x1="210" y1="185" x2="990" y2="185" stroke="url(#lpBorder)" stroke-width="5" stroke-dasharray="10,6"/>
+
+  <!-- Card 1: Tier 1 Beginner -->
+  <rect x="36" y="88" width="352" height="204" rx="14" fill="#12102B" stroke="#00E5FF" stroke-width="2.5"/>
+  <rect x="54" y="106" width="210" height="26" rx="6" fill="#00E5FF" opacity="0.16"/>
+  <text x="66" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="900" fill="#00E5FF" letter-spacing="1">TIER 1 • MISSIONS 00–05</text>
+  <text x="54" y="158" font-family="Arial Black, Segoe UI, sans-serif" font-size="19" font-weight="900" fill="#FFFFFF">STREET LEVEL (BEGINNER)</text>
+  <text x="54" y="184" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#D5CEF0">• Hyper-V Golden Images &amp; Server Core</text>
+  <text x="54" y="206" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#D5CEF0">• Windows Admin Center v2 &amp; BitLocker/EFS</text>
+  <text x="54" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#D5CEF0">• AD Forest (ad.leonida.vc), GPO, DNS, DHCP</text>
+  <text x="54" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#D5CEF0">• Backup, VSS, FSRM, PerfMon, IIS &amp; Containers</text>
+  <text x="54" y="276" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#00E5FF">WANTED DIFFICULTY: ★☆☆☆☆ → ★★★☆☆</text>
+
+  <!-- Card 2: Tier 2 Intermediate -->
+  <rect x="424" y="88" width="352" height="204" rx="14" fill="#12102B" stroke="#FF7A2F" stroke-width="2.5"/>
+  <rect x="442" y="106" width="225" height="26" rx="6" fill="#FF7A2F" opacity="0.18"/>
+  <text x="454" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="900" fill="#FFD36E" letter-spacing="1">TIER 2 • MISSIONS 06–10</text>
+  <text x="442" y="158" font-family="Arial Black, Segoe UI, sans-serif" font-size="18.5" font-weight="900" fill="#FFFFFF">SYNDICATE BOSS (INTERM.)</text>
+  <text x="442" y="184" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#D5CEF0">• Multi-Site AD, 5 FSMO Roles, NTP &amp; RODC</text>
+  <text x="442" y="206" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#D5CEF0">• ReFS Native Dedup, DFS-N/DFSR &amp; SMB QUIC</text>
+  <text x="442" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#D5CEF0">• 2-Tier AD CS PKI &amp; WS 2025 dMSA Accounts</text>
+  <text x="442" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#D5CEF0">• HA DHCP, DNSSEC, IKEv2 VPN, DSC &amp; JEA</text>
+  <text x="442" y="276" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#FFD36E">WANTED DIFFICULTY: ★★★☆☆ → ★★★★☆</text>
+
+  <!-- Card 3: Tier 3 Expert -->
+  <rect x="812" y="88" width="352" height="204" rx="14" fill="#12102B" stroke="#FF2D95" stroke-width="2.5"/>
+  <rect x="830" y="106" width="225" height="26" rx="6" fill="#FF2D95" opacity="0.2"/>
+  <text x="842" y="124" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="900" fill="#FF85C2" letter-spacing="1">TIER 3 • MISSIONS 11–15</text>
+  <text x="830" y="158" font-family="Arial Black, Segoe UI, sans-serif" font-size="19" font-weight="900" fill="#FFFFFF">KINGPIN OF LEONIDA</text>
+  <text x="830" y="184" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#D5CEF0">• Failover Clusters, S2D, Network ATC &amp; GPU-P</text>
+  <text x="830" y="206" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#D5CEF0">• Secured-Core, Credential Guard &amp; WS25 LAPS</text>
+  <text x="830" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#D5CEF0">• Azure Arc, Zero-Reboot Hotpatch &amp; Entra ID</text>
+  <text x="830" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#D5CEF0">• 32KB AD Upgrade, DTrace &amp; Capstone Heist!</text>
+  <text x="830" y="276" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#FF2D95">WANTED DIFFICULTY: ★★★★☆ → ★★★★★</text>
+</svg>

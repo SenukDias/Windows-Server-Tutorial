@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="psGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1A264D"/>
+      <stop offset="100%" stop-color="#0B132B"/>
+    </linearGradient>
+  </defs>
+  <polygon points="12,10 58,10 52,54 6,54" rx="6" fill="url(#psGrad)" stroke="#00E5FF" stroke-width="3"/>
+  <polyline points="19,22 31,32 17,42" fill="none" stroke="#00E5FF" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="32" y1="43" x2="45" y2="43" stroke="#FF2D95" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

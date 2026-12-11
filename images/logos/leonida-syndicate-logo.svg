@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56" width="260" height="56">
+  <defs>
+    <linearGradient id="viceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD36E"/>
+      <stop offset="35%" stop-color="#FF7A2F"/>
+      <stop offset="70%" stop-color="#FF2D95"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="4" width="48" height="48" rx="10" fill="#130F2B" stroke="url(#viceGrad)" stroke-width="2.5"/>
+  <rect x="11" y="13" width="13" height="13" rx="2" fill="#FFD36E"/>
+  <rect x="28" y="13" width="13" height="13" rx="2" fill="#FF7A2F"/>
+  <rect x="11" y="30" width="13" height="13" rx="2" fill="#FF2D95"/>
+  <rect x="28" y="30" width="13" height="13" rx="2" fill="#00E5FF"/>
+  <text x="60" y="25" font-family="Arial Black, Impact, sans-serif" font-size="16" font-weight="900" fill="url(#viceGrad)" letter-spacing="1">LEONIDA LAB</text>
+  <text x="60" y="43" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#E6DEFF" letter-spacing="1.5">WINDOWS SERVER 2025</text>
+</svg>

@@ -1,0 +1,25 @@
+{
+  "name": "windows-server-2025-leonida-syndicate-lab",
+  "version": "1.0.0",
+  "description": "GTA VI Retro-Styled Comprehensive Microsoft Windows Server 2025 Beginner-to-Expert Lab (Desktop GUI, Windows Admin Center Web & PowerShell CLI)",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SenukDias/Windows-Server-Tutorial.git"
+  },
+  "homepage": "https://ws2025.senukdias.tech",
+  "scripts": {
+    "validate": "python scripts/00-lab-builder/validate_repo.py"
+  },
+  "keywords": [
+    "windows-server-2025",
+    "active-directory",
+    "windows-admin-center",
+    "powershell",
+    "hyper-v",
+    "azure-arc",
+    "homelab",
+    "gta-vi-theme"
+  ],
+  "author": "Senuk Dias",
+  "license": "MIT"
+}

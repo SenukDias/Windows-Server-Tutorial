@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 360" width="980" height="360">
+  <rect x="2" y="2" width="976" height="356" rx="12" fill="#0A0E1A" stroke="#00E5FF" stroke-width="2"/>
+  <rect x="2" y="2" width="976" height="42" rx="12" fill="#131B30"/>
+  <text x="22" y="28" font-family="Consolas, Segoe UI, monospace" font-size="13" font-weight="800" fill="#00E5FF">&gt;_ PowerShell &amp; Nerdctl/Docker — IIS &amp; Windows Server 2025 Containers</text>
+  <rect x="780" y="10" width="180" height="25" rx="5" fill="#0D0B1E" stroke="#00E5FF"/>
+  <text x="794" y="27" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#00E5FF">MODE C: POWERSHELL CLI</text>
+  
+  <text x="28" y="104" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00E5FF">PS C:\&gt; Install-WindowsFeature Web-Server -IncludeManagementTools</text>
+  <text x="28" y="150" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00E5FF">PS C:\&gt; New-Website -Name &#x27;OnlyRawPortal&#x27; -HostHeader &#x27;portal.onlyraw.vc&#x27; -PhysicalPath &#x27;C:\inetpub\onlyraw&#x27;</text>
+  <text x="28" y="196" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00E5FF">PS C:\&gt; docker run -d --name onlyraw-api -p 8080:80 mcr.microsoft.com/windows/nanoserver:ltsc2025</text>
+  <text x="28" y="242" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00F5A0">[OK] HTTP 200 OK from https://portal.onlyraw.vc &amp; container onlyraw-api:8080.</text>
+</svg>

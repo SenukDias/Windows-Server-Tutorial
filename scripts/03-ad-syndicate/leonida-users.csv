@@ -1,0 +1,12 @@
+GivenName,Surname,SamAccountName,DisplayName,Title,Department,OUPath,Groups
+Lucia,Caminos,l.caminos,Lucia Caminos,Lead Infrastructure Architect,IT Architecture,"OU=IT_Architecture,OU=ViceCity",GG_IT_Architects
+Lucia,Caminos (Tier-0),adm-lucia,Lucia Caminos [Tier-0 Admin],Enterprise Tier-0 Architect,Tier-0 Infrastructure,"OU=Tier0_Admins,OU=Tier0_Infrastructure","GG_Tier0_Architects;Domain Admins;Protected Users"
+Jason,Duval,j.duval,Jason Duval,Server Core & Automation Lead,IT Architecture,"OU=IT_Architecture,OU=ViceCity",GG_IT_Architects
+Jason,Duval (ServerOps),svc-ops-jason,Jason Duval [Tier-1 Ops],Tier-1 Server Operator,IT Architecture,"OU=IT_Architecture,OU=ViceCity",GG_Tier1_ServerOps
+Boobie,Ike,b.ike,Boobie Ike,Chairman & Vice City Mogul,Executive Board,"OU=Executive_Board,OU=ViceCity",GG_Executives
+DreQuan,Priest,d.priest,Dre'Quan Priest,CEO - Only Raw Records,Only Raw Records,"OU=OnlyRaw_Records,OU=ViceCity",GG_OnlyRaw_Managers
+Bae-Luxe,RealDimez,baeluxe,Bae-Luxe (Real Dimez),Recording Artist & Creator,Only Raw Records,"OU=Artists_Media,OU=OnlyRaw_Records,OU=ViceCity",GG_Media_Creators
+Roxy,RealDimez,roxy,Roxy (Real Dimez),Recording Artist & Creator,Only Raw Records,"OU=Artists_Media,OU=OnlyRaw_Records,OU=ViceCity",GG_Media_Creators
+Cal,Hampton,c.hampton,Cal Hampton,Principal SOC & Signal Analyst,SecOps SOC,"OU=SecOps_SOC,OU=ViceCity","GG_SecOps_Auditors;Event Log Readers"
+Raul,Bautista,r.bautista,Raul Bautista,Director of Vault Operations,High-Stakes Vault,"OU=HighStakes_Vault,OU=ViceCity",GG_Vault_Planners
+Brian,Heder,b.heder,Brian Heder,Keys Maritime & Boatyard Director,Keys Maritime,"OU=Keys_Maritime,OU=LeonidaKeys",GG_Keys_Logistics

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 250" width="1200" height="250">
+  <defs>
+    <linearGradient id="bg_12" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0B1E"/>
+      <stop offset="55%" stop-color="#1A1238"/>
+      <stop offset="100%" stop-color="#2B104E"/>
+    </linearGradient>
+    <linearGradient id="sun_12" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFD36E"/>
+      <stop offset="45%" stop-color="#FF7A2F"/>
+      <stop offset="100%" stop-color="#FF2D95"/>
+    </linearGradient>
+    <linearGradient id="bar_12" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFD36E"/>
+      <stop offset="30%" stop-color="#FF7A2F"/>
+      <stop offset="65%" stop-color="#FF2D95"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Main Card Frame -->
+  <rect x="3" y="3" width="1194" height="244" rx="16" fill="url(#bg_12)" stroke="url(#bar_12)" stroke-width="3"/>
+
+  <!-- Synthwave Perspective Grid & Vice Sun on Right -->
+  <circle cx="1055" cy="135" r="78" fill="url(#sun_12)" opacity="0.88"/>
+  <rect x="965" y="128" width="180" height="5" fill="#1A1238"/>
+  <rect x="965" y="143" width="180" height="7" fill="#1A1238"/>
+  <rect x="965" y="160" width="180" height="9" fill="#1A1238"/>
+  <rect x="965" y="179" width="180" height="12" fill="#1A1238"/>
+
+  <!-- Stylized Vice City Skyline & Server Tower Silhouettes -->
+  <polygon points="890,220 890,155 920,155 920,220" fill="#0D0B1E"/>
+  <polygon points="928,220 928,125 965,125 965,220" fill="#0D0B1E"/>
+  <polygon points="973,220 973,142 1005,142 1005,220" fill="#0D0B1E"/>
+  <polygon points="1095,220 1095,132 1132,132 1132,220" fill="#0D0B1E"/>
+  <polygon points="1140,220 1140,162 1172,162 1172,220" fill="#0D0B1E"/>
+  <!-- Blinking Server Rack LEDs -->
+  <circle cx="940" cy="140" r="2.2" fill="#00E5FF"/>
+  <circle cx="952" cy="140" r="2.2" fill="#FF2D95"/>
+  <circle cx="940" cy="152" r="2.2" fill="#00E5FF"/>
+  <circle cx="952" cy="152" r="2.2" fill="#FFD36E"/>
+  <circle cx="1110" cy="148" r="2.2" fill="#00E5FF"/>
+  <circle cx="1120" cy="148" r="2.2" fill="#FF2D95"/>
+  <line x1="860" y1="220" x2="1185" y2="220" stroke="#00E5FF" stroke-width="2" opacity="0.7"/>
+
+  <!-- Top Accent Strip -->
+  <rect x="36" y="28" width="295" height="28" rx="6" fill="#120D29" stroke="#FF2D95" stroke-width="1.8"/>
+  <text x="50" y="47" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#FF2D95" letter-spacing="1.2">TIER 3 • KINGPIN OF LEONIDA (EXPERT)</text>
+
+  <rect x="345" y="28" width="210" height="28" rx="6" fill="#120D29" stroke="#FFD36E" stroke-width="1.5"/>
+  <text x="359" y="47" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#FFD36E" letter-spacing="1">WANTED DIFFICULTY: ★★★★☆</text>
+
+  <!-- Mission Number & Main Title -->
+  <text x="36" y="96" font-family="Consolas, Segoe UI, monospace" font-size="17" font-weight="800" fill="#FF2D95" letter-spacing="2.5">MISSION 12 // WINDOWS SERVER 2025</text>
+  <text x="36" y="136" font-family="Arial Black, Impact, Segoe UI, sans-serif" font-size="27" font-weight="900" fill="#FFFFFF" letter-spacing="0.8">ZERO-TRUST HARDENING: SECURED-CORE, LAPS &amp; CREDENTIAL GUARD</text>
+
+  <!-- Handler & Target Metadata Footer -->
+  <line x1="36" y1="158" x2="840" y2="158" stroke="#2E2459" stroke-width="1.5"/>
+  <text x="36" y="185" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#00E5FF">🌴 STORY HANDLER: <tspan fill="#FFFFFF">Cal Hampton &amp; Raul Bautista</tspan></text>
+  <text x="36" y="212" font-family="Consolas, Segoe UI, monospace" font-size="12.5" font-weight="600" fill="#FFD36E">🎯 LAB TARGETS: <tspan fill="#D9D0F5">Fleet-Wide VBS / Credential Guard • Native WS 2025 LAPS • Tier-0 Silos</tspan></text>
+</svg>

@@ -1,0 +1,206 @@
+// ============================================================================
+// GTA VI / Vice City Retro-Modern Synthwave Theme for Just the Docs
+// ============================================================================
+
+:root {
+  --vc-pink: #ff2d95;
+  --vc-cyan: #00e5ff;
+  --vc-orange: #ff7a2f;
+  --vc-gold: #ffd36e;
+  --vc-violet: #7b2cbf;
+  --vc-navy: #0d0b1e;
+  --vc-surface: #171233;
+  --vc-border: #2e2459;
+  --vc-gradient: linear-gradient(90deg, #ffd36e 0%, #ff7a2f 28%, #ff2d95 62%, #7b2cbf 85%, #00e5ff 100%);
+}
+
+body {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  border-top: 4px solid transparent;
+  border-image: var(--vc-gradient) 1;
+}
+
+code, pre, .highlight {
+  font-family: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+}
+
+// Retro Vice City Display Headings
+.main-content h1 {
+  font-family: "Archivo Black", "Plus Jakarta Sans", sans-serif;
+  letter-spacing: 0.02em;
+  background: linear-gradient(90deg, #ffd36e 0%, #ff7a2f 35%, #ff2d95 75%, #00e5ff 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.main-content h2 {
+  border-bottom: 1px solid var(--vc-border);
+  padding-bottom: 0.35rem;
+  color: #ffffff;
+}
+
+// Sidebar Neon Active Link Styling
+.nav-list .nav-list-item .nav-list-link.active {
+  color: #ffffff;
+  background: linear-gradient(90deg, rgba(255, 45, 149, 0.22) 0%, rgba(0, 229, 255, 0.06) 100%);
+  border-left: 3px solid var(--vc-pink);
+  font-weight: 700;
+}
+
+.nav-list .nav-list-item .nav-list-link:hover {
+  color: var(--vc-cyan);
+  background-color: rgba(0, 229, 255, 0.08);
+}
+
+// Interactive Mission Progress HUD in Sidebar / Top
+.leonida-hud {
+  margin: 0.75rem 1rem 1rem;
+  padding: 0.75rem 0.9rem;
+  background: linear-gradient(145deg, #1a1438 0%, #110d26 100%);
+  border: 1px solid var(--vc-border);
+  border-radius: 10px;
+  box-shadow: 0 0 18px rgba(255, 45, 149, 0.12);
+}
+
+.leonida-hud-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--vc-gold);
+  margin-bottom: 0.45rem;
+}
+
+.leonida-hud-bar {
+  width: 100%;
+  height: 8px;
+  background: #0a0818;
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.leonida-hud-fill {
+  height: 100%;
+  width: 0%;
+  background: var(--vc-gradient);
+  transition: width 0.35s ease;
+}
+
+.leonida-mission-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0.75rem 0 1.25rem;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--vc-pink);
+  background: rgba(255, 45, 149, 0.12);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.leonida-mission-toggle:hover {
+  background: rgba(255, 45, 149, 0.28);
+  box-shadow: 0 0 14px rgba(255, 45, 149, 0.4);
+}
+
+.leonida-mission-toggle.completed {
+  border-color: var(--vc-cyan);
+  background: rgba(0, 229, 255, 0.16);
+  color: var(--vc-cyan);
+}
+
+// Tri-Mode Switcher Pill Bar (Desktop GUI | Windows Admin Center Web | PowerShell CLI)
+.leonida-trimode-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin: 1rem 0 0.5rem;
+  padding: 0.45rem;
+  background: #120e29;
+  border: 1px solid var(--vc-border);
+  border-radius: 10px;
+}
+
+.leonida-trimode-btn {
+  padding: 0.42rem 0.85rem;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #c9bfe6;
+  font-size: 0.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.leonida-trimode-btn:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.leonida-trimode-btn.active[data-target="desktop"] {
+  background: rgba(255, 122, 47, 0.18);
+  border-color: var(--vc-orange);
+  color: var(--vc-gold);
+}
+
+.leonida-trimode-btn.active[data-target="wac"] {
+  background: rgba(255, 45, 149, 0.18);
+  border-color: var(--vc-pink);
+  color: #ff85c2;
+}
+
+.leonida-trimode-btn.active[data-target="powershell"] {
+  background: rgba(0, 229, 255, 0.16);
+  border-color: var(--vc-cyan);
+  color: var(--vc-cyan);
+}
+
+.leonida-trimode-btn.active[data-target="all"] {
+  background: rgba(123, 44, 191, 0.25);
+  border-color: #b57cff;
+  color: #ffffff;
+}
+
+// Styled Details / Accordions for GitHub + Web Parity
+details {
+  margin: 0.75rem 0;
+  padding: 0.75rem 1rem;
+  background: var(--vc-surface);
+  border: 1px solid var(--vc-border);
+  border-radius: 10px;
+}
+
+details[open] {
+  border-color: rgba(0, 229, 255, 0.45);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+details > summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: #ffffff;
+  user-select: none;
+}
+
+// Tables & Blockquotes
+.main-content blockquote {
+  border-left: 4px solid var(--vc-pink);
+  background: rgba(255, 45, 149, 0.07);
+  padding: 0.75rem 1rem;
+  border-radius: 0 8px 8px 0;
+  color: #efeaff;
+}
+
+.main-content img {
+  border-radius: 8px;
+}

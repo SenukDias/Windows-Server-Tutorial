@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 410" width="980" height="410">
+  <!-- Browser & WAC v2 Header -->
+  <rect x="2" y="2" width="976" height="406" rx="12" fill="#0F0C24" stroke="#FF2D95" stroke-width="2"/>
+  <rect x="2" y="2" width="976" height="44" rx="12" fill="#1A1438"/>
+  <circle cx="22" cy="24" r="5.5" fill="#FF7A2F"/>
+  <circle cx="40" cy="24" r="5.5" fill="#FFD36E"/>
+  <circle cx="58" cy="24" r="5.5" fill="#00E5FF"/>
+  <rect x="82" y="11" width="680" height="26" rx="6" fill="#0D0A1E" stroke="#362A6B"/>
+  <text x="96" y="28" font-family="Consolas, monospace" font-size="12" fill="#00E5FF">🔒 https://vc-wac01.ad.leonida.vc/#!/server/vc-web01/powershell</text>
+  <text x="785" y="28" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#FF2D95">Windows Admin Center v2</text>
+
+  <!-- Left WAC Extensions Sidebar -->
+  <rect x="16" y="58" width="198" height="334" rx="8" fill="#151030" stroke="#2E2459"/>
+  <text x="28" y="84" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#FF2D95">🌐 WAC TOOLS BLADE</text>
+  <text x="32" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#C9BFE6">Overview &amp; System</text>
+  <rect x="24" y="124" width="182" height="28" rx="5" fill="#2A1E5C" stroke="#FF2D95" stroke-width="1.2"/>
+  <text x="32" y="142" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">▸ Integrated Browser Powe</text>
+  <text x="32" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#C9BFE6">Active Directory &amp; DNS</text>
+  <text x="32" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#C9BFE6">Files &amp; SMB over QUIC</text>
+  <text x="32" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#C9BFE6">Security &amp; Certificates</text>
+  <text x="32" y="244" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#C9BFE6">Azure Hybrid Center</text>
+  <text x="32" y="268" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#C9BFE6">PowerShell &amp; Packet Mon</text>
+  <rect x="26" y="346" width="178" height="32" rx="6" fill="#0D0B1E" stroke="#FF2D95"/>
+  <text x="36" y="366" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#FF85C2">MODE B: WAC WEB UI</text>
+
+  <!-- Right WAC Workspace -->
+  <rect x="224" y="58" width="740" height="334" rx="8" fill="#130E2B" stroke="#2E2459"/>
+  <text x="240" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="800" fill="#FFFFFF">Integrated Browser PowerShell &amp; Scheduled Tasks</text>
+  <text x="240" y="110" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#B9AEDB">Remote browser administration from VC-PAW01 via VC-WAC01 Gateway (SSO Kerberos):</text>
+  
+  <rect x="235" y="144" width="715" height="66" rx="8" fill="#191436" stroke="#00E5FF" stroke-width="1.8"/>
+  <text x="252" y="170" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#00E5FF">① Browser PS Console</text>
+  <text x="252" y="193" font-family="Consolas, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#F2EDFF">Connected to constrained JEA Endpoint [LeonidaJuniorOps] via WAC</text>
+  <rect x="235" y="222" width="715" height="66" rx="8" fill="#191436" stroke="#FFD36E" stroke-width="1.8"/>
+  <text x="252" y="248" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFD36E">② Windows Updates</text>
+  <text x="252" y="271" font-family="Consolas, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#F2EDFF">Scheduled Maintenance Window: Sundays 03:00 EST with Auto-Snapshot</text>
+  <rect x="235" y="300" width="715" height="66" rx="8" fill="#191436" stroke="#FF2D95" stroke-width="1.8"/>
+  <text x="252" y="326" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#FF2D95">③ Inventory Export</text>
+  <text x="252" y="349" font-family="Consolas, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#F2EDFF">Fleet-wide OS build &amp; role compliance CSV exported across 10 servers</text>
+</svg>

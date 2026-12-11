@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 255 52" width="255" height="52">
+  <defs>
+    <linearGradient id="g_startmission00" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00E5FF"/>
+      <stop offset="100%" stop-color="#7B2CBF"/>
+    </linearGradient>
+    <linearGradient id="bg_startmission00" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1C163B"/>
+      <stop offset="100%" stop-color="#0D0B1E"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="251" height="48" rx="10" fill="url(#bg_startmission00)" stroke="url(#g_startmission00)" stroke-width="2.5"/>
+  <rect x="7" y="7" width="5" height="38" rx="2.5" fill="url(#g_startmission00)"/>
+  <text x="22" y="23" font-family="Segoe UI, Arial Black, sans-serif" font-size="12.5" font-weight="900" fill="#FFFFFF" letter-spacing="0.8">🌴 START LAB PROLOGUE</text>
+  <text x="22" y="39" font-family="Consolas, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#00E5FF" letter-spacing="0.6">DEPLOY LEONIDA HYPER-V LAB</text>
+</svg>

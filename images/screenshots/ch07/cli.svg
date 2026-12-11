@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 360" width="980" height="360">
+  <rect x="2" y="2" width="976" height="356" rx="12" fill="#0A0E1A" stroke="#00E5FF" stroke-width="2"/>
+  <rect x="2" y="2" width="976" height="42" rx="12" fill="#131B30"/>
+  <text x="22" y="28" font-family="Consolas, Segoe UI, monospace" font-size="13" font-weight="800" fill="#00E5FF">&gt;_ PowerShell — WS 2025 SMB over QUIC &amp; ReFS Native Deduplication</text>
+  <rect x="780" y="10" width="180" height="25" rx="5" fill="#0D0B1E" stroke="#00E5FF"/>
+  <text x="794" y="27" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#00E5FF">MODE C: POWERSHELL CLI</text>
+  
+  <text x="28" y="104" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00E5FF">PS C:\&gt; Enable-DedupVolume -Volume &#x27;E:&#x27; -DataAccess   # WS 2025 Native ReFS Dedup + Compression</text>
+  <text x="28" y="150" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00E5FF">PS C:\&gt; New-SmbServerCertificateMapping -Name &#x27;vc-fs01.ad.leonida.vc&#x27; -Thumbprint $Cert.Thumbprint -StoreName My</text>
+  <text x="28" y="196" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00E5FF">PS C:\&gt; New-NetTransportFilter -SettingName Internet -LocalPortStart 443 -LocalPortEnd 443</text>
+  <text x="28" y="242" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00E5FF">PS C:\&gt; net use Z: \\vc-fs01.ad.leonida.vc\Manifests /TRANSPORT:QUIC</text>
+  <text x="28" y="288" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00F5A0">[OK] Share mounted over TLS 1.3 QUIC (UDP/443) with zero VPN tunnel required!</text>
+</svg>

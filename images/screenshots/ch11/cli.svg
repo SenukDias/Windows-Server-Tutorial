@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 360" width="980" height="360">
+  <rect x="2" y="2" width="976" height="356" rx="12" fill="#0A0E1A" stroke="#00E5FF" stroke-width="2"/>
+  <rect x="2" y="2" width="976" height="42" rx="12" fill="#131B30"/>
+  <text x="22" y="28" font-family="Consolas, Segoe UI, monospace" font-size="13" font-weight="800" fill="#00E5FF">&gt;_ PowerShell — WS 2025 Network ATC, S2D &amp; Certificate Workgroup Cluster</text>
+  <rect x="780" y="10" width="180" height="25" rx="5" fill="#0D0B1E" stroke="#00E5FF"/>
+  <text x="794" y="27" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#00E5FF">MODE C: POWERSHELL CLI</text>
+  
+  <text x="28" y="104" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00E5FF">PS C:\&gt; Add-NetIntent -Name &#x27;Compute_Mgmt&#x27; -Management -Compute -AdapterName &#x27;NIC01&#x27;,&#x27;NIC02&#x27;</text>
+  <text x="28" y="150" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00E5FF">PS C:\&gt; Add-NetIntent -Name &#x27;Storage_SMB&#x27; -Storage -AdapterName &#x27;RDMA01&#x27;,&#x27;RDMA02&#x27;</text>
+  <text x="28" y="196" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00E5FF">PS C:\&gt; New-Cluster -Name &#x27;PG-CLUST01&#x27; -Node &#x27;PG-HV01&#x27;,&#x27;PG-HV02&#x27; -StaticAddress 10.60.30.50</text>
+  <text x="28" y="242" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00E5FF">PS C:\&gt; Enable-ClusterStorageSpacesDirect -CacheState Enabled</text>
+  <text x="28" y="288" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00F5A0">[OK] Network ATC intents converged; S2D Cluster Shared Volume C:\ClusterStorage\Volume1 online.</text>
+</svg>

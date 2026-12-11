@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 360" width="980" height="360">
+  <rect x="2" y="2" width="976" height="356" rx="12" fill="#0A0E1A" stroke="#00E5FF" stroke-width="2"/>
+  <rect x="2" y="2" width="976" height="42" rx="12" fill="#131B30"/>
+  <text x="22" y="28" font-family="Consolas, Segoe UI, monospace" font-size="13" font-weight="800" fill="#00E5FF">&gt;_ PowerShell — Backup, FSRM Quota &amp; Security Event Triage</text>
+  <rect x="780" y="10" width="180" height="25" rx="5" fill="#0D0B1E" stroke="#00E5FF"/>
+  <text x="794" y="27" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="800" fill="#00E5FF">MODE C: POWERSHELL CLI</text>
+  
+  <text x="28" y="104" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00E5FF">PS C:\&gt; New-FsrmQuota -Path &#x27;E:\Shares\RealDimez&#x27; -Size 10GB -Description &#x27;Real Dimez Studio Cap&#x27;</text>
+  <text x="28" y="150" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00E5FF">PS C:\&gt; Get-WinEvent -FilterHashtable @{LogName=&#x27;Security&#x27;; Id=4625,4740} -MaxEvents 10</text>
+  <text x="28" y="196" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00E5FF">PS C:\&gt; Start-WBBackup -Policy $SyndicateBackupPolicy -Async</text>
+  <text x="28" y="242" font-family="Consolas, JetBrains Mono, monospace" font-size="12.5" font-weight="600" fill="#00F5A0">[OK] FSRM Quota enforced; 3 failed brute-force attempts traced to workstation 10.60.10.145.</text>
+</svg>

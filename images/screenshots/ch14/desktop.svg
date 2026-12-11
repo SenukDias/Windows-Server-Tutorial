@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 410" width="980" height="410">
+  <!-- Windows Server 2025 Desktop Experience Chrome -->
+  <rect x="2" y="2" width="976" height="406" rx="12" fill="#141824" stroke="#3A4563" stroke-width="2"/>
+  <rect x="2" y="2" width="976" height="40" rx="12" fill="#1F2638"/>
+  <rect x="16" y="13" width="16" height="16" rx="2" fill="#00A4EF"/>
+  <text x="42" y="26" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#FFFFFF">Hyper-V Replica Failover Test &amp; AD Forest Functional Level Verification</text>
+  <circle cx="918" cy="21" r="6" fill="#FFD36E"/>
+  <circle cx="938" cy="21" r="6" fill="#00E5FF"/>
+  <circle cx="958" cy="21" r="6" fill="#FF2D95"/>
+
+  <!-- Left MMC / Server Manager Tree Pane -->
+  <rect x="16" y="56" width="198" height="334" rx="8" fill="#191F2E" stroke="#2B344D"/>
+  <text x="30" y="82" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#00E5FF">🖥️ SERVER MANAGER / MMC</text>
+  <rect x="26" y="96" width="178" height="28" rx="5" fill="#25304A"/>
+  <text x="36" y="114" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#FFFFFF">▸ ad.leonida.vc</text>
+  <text x="36" y="144" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#B8C4E0">  ├─ VC-DC01 (Local)</text>
+  <text x="36" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#B8C4E0">  ├─ VC-DC02-CORE</text>
+  <text x="36" y="192" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#B8C4E0">  ├─ VC-FS01</text>
+  <text x="36" y="216" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#B8C4E0">  ├─ VC-WEB01</text>
+  <text x="36" y="240" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#B8C4E0">  └─ KEYS-RODC01</text>
+  <rect x="26" y="346" width="178" height="32" rx="6" fill="#130F2B" stroke="#FF7A2F"/>
+  <text x="38" y="366" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="800" fill="#FFD36E">MODE A: DESKTOP GUI</text>
+
+  <!-- Right Configuration Pane -->
+  <rect x="224" y="56" width="740" height="334" rx="8" fill="#171C29" stroke="#2B344D"/>
+  <text x="240" y="85" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Mission 14 — Annotated Desktop Configuration Checkpoints</text>
+  <text x="240" y="106" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#9AA8C7">Verify each highlighted setting below in your local GUI or Win 11 RSAT console:</text>
+  
+  <rect x="235" y="128" width="715" height="68" rx="8" fill="#1E2436" stroke="#FF2D95" stroke-width="1.8"/>
+  <rect x="249" y="142" width="175" height="26" rx="5" fill="#FF2D95" opacity="0.18"/>
+  <text x="259" y="160" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#FF2D95">① Hyper-V Replica</text>
+  <text x="255" y="183" font-family="Consolas, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#F0F4FF">Async 30s Replication VC-HQ -&gt; Port Gellhorn • Test Failover Verified</text>
+  <rect x="235" y="210" width="715" height="68" rx="8" fill="#1E2436" stroke="#00E5FF" stroke-width="1.8"/>
+  <rect x="249" y="224" width="175" height="26" rx="5" fill="#00E5FF" opacity="0.18"/>
+  <text x="259" y="242" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#00E5FF">② Authoritative Restore</text>
+  <text x="255" y="265" font-family="Consolas, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#F0F4FF">Restored accidentally purged OU=OnlyRaw_Records via ntdsutil + Recycle Bin</text>
+  <rect x="235" y="292" width="715" height="68" rx="8" fill="#1E2436" stroke="#FFD36E" stroke-width="1.8"/>
+  <rect x="249" y="306" width="175" height="26" rx="5" fill="#FFD36E" opacity="0.18"/>
+  <text x="259" y="324" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="800" fill="#FFD36E">③ 32KB AD Database</text>
+  <text x="255" y="347" font-family="Consolas, Segoe UI, sans-serif" font-size="12.5" font-weight="600" fill="#F0F4FF">Forest upgraded to WS 2025 32KB JET Page Format for multi-value scaling</text>
+</svg>

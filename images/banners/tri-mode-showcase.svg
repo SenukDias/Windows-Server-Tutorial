@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280">
+  <defs>
+    <linearGradient id="tmBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D0B1E"/>
+      <stop offset="100%" stop-color="#1E133D"/>
+    </linearGradient>
+    <linearGradient id="tmStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FF7A2F"/>
+      <stop offset="50%" stop-color="#FF2D95"/>
+      <stop offset="100%" stop-color="#00E5FF"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="3" y="3" width="1194" height="274" rx="18" fill="url(#tmBg)" stroke="url(#tmStroke)" stroke-width="3"/>
+  <text x="600" y="42" text-anchor="middle" font-family="Arial Black, Impact, Segoe UI, sans-serif" font-size="20" font-weight="900" fill="#FFFFFF" letter-spacing="2">🎛️ THE TRI-MODE EXECUTION ENGINE — EVERY TASK, THREE WAYS</text>
+
+  <!-- Panel 1: Desktop GUI -->
+  <rect x="34" y="68" width="356" height="184" rx="12" fill="#14162B" stroke="#FF7A2F" stroke-width="2.2"/>
+  <rect x="34" y="68" width="356" height="34" rx="12" fill="#261D3A"/>
+  <circle cx="54" cy="85" r="5" fill="#FF7A2F"/>
+  <text x="70" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="900" fill="#FFD36E">MODE A • DESKTOP EXPERIENCE GUI</text>
+  <text x="52" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#E5E0FA">• Server Manager &amp; Role Wizards</text>
+  <text x="52" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#E5E0FA">• MMC Consoles (ADUC, ADAC, GPMC, DNS)</text>
+  <text x="52" y="174" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#E5E0FA">• Failover Cluster &amp; PKI Snap-ins</text>
+  <text x="52" y="198" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#E5E0FA">• Remote Win 11 RSAT Workstation</text>
+  <text x="52" y="232" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#FF7A2F">Targets: VC-DC01, VC-FS01, VC-PAW01</text>
+
+  <!-- Panel 2: Windows Admin Center Web -->
+  <rect x="422" y="68" width="356" height="184" rx="12" fill="#14112E" stroke="#FF2D95" stroke-width="2.2"/>
+  <rect x="422" y="68" width="356" height="34" rx="12" fill="#2B1644"/>
+  <circle cx="442" cy="85" r="5" fill="#FF2D95"/>
+  <text x="458" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="900" fill="#FF85C2">MODE B • WINDOWS ADMIN CENTER v2</text>
+  <text x="440" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#E5E0FA">• Modern HTTPS Browser Management Hub</text>
+  <text x="440" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#E5E0FA">• AD, DNS, DHCP, Storage &amp; Security Blades</text>
+  <text x="440" y="174" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#E5E0FA">• 1-Click SMB over QUIC &amp; Packet Capture</text>
+  <text x="440" y="198" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#E5E0FA">• Azure Hybrid Center (Arc &amp; Hotpatching)</text>
+  <text x="440" y="232" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#FF2D95">Gateway: https://vc-wac01.ad.leonida.vc</text>
+
+  <!-- Panel 3: PowerShell & Server Core CLI -->
+  <rect x="810" y="68" width="356" height="184" rx="12" fill="#0D1526" stroke="#00E5FF" stroke-width="2.2"/>
+  <rect x="810" y="68" width="356" height="34" rx="12" fill="#152542"/>
+  <circle cx="830" cy="85" r="5" fill="#00E5FF"/>
+  <text x="846" y="90" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="900" fill="#00E5FF">MODE C • POWERSHELL 7 &amp; CORE CLI</text>
+  <text x="828" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#E5E0FA">• Idempotent PowerShell 5.1 &amp; PS 7 Cmdlets</text>
+  <text x="828" y="150" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#E5E0FA">• Server Core SConfig &amp; Default OpenSSH</text>
+  <text x="828" y="174" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#E5E0FA">• WinRM Invoke-Command, DSC &amp; JEA</text>
+  <text x="828" y="198" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#E5E0FA">• Native WS 2025 DTrace &amp; PktMon Triage</text>
+  <text x="828" y="232" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#00E5FF">Targets: VC-DC02-CORE, PG-HV01/02, Fleet</text>
+</svg>
